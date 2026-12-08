@@ -2,11 +2,11 @@
 
 <p align="center">
   <b>Software Engineer · Full-Stack (MERN) · Backend & System Design · DSA</b><br/>
-  <sub>CSE @ BIT Mesra '27 · Ex-Full Stack Engineer Intern @ Stedzo · LeetCode 1786 (Top 8%)</sub>
+  <sub>CSE @ BIT Mesra '27 · Ex-Full Stack Engineer Intern @ Stedzo · LeetCode Knight 1871 (Top 6%) · Codeforces Pupil</sub>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=6C63FF&center=true&vCenter=true&width=640&lines=I+build+production-grade+REST+APIs;Node.js+%7C+Express+%7C+MongoDB+%7C+React;Shipped+3+backend+features+at+Stedzo;Latest+build%3A+Volunteer+%7C+MERN+%2B+Socket.IO+%2B+Maps;1000%2B+DSA+problems+solved;Open+to+SDE+%2F+Backend+%2F+Full-Stack+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=6C63FF&center=true&vCenter=true&width=640&lines=I+build+production-grade+REST+APIs;Node.js+%7C+Express+%7C+MongoDB+%7C+React;Shipped+3+backend+features+at+Stedzo;Latest+build%3A+Volunteer+%7C+MERN+%2B+Socket.IO+%2B+Maps;1150%2B+DSA+problems+solved;LeetCode+Knight+%7C+Codeforces+Pupil;Open+to+SDE+%2F+Backend+%2F+Full-Stack+roles" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -16,8 +16,9 @@
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/RDHF/"><img src="https://img.shields.io/badge/LeetCode-1786_·_Top_8%25-FFA116?style=flat-square&logo=leetcode&logoColor=black" /></a>
-  <a href="https://codeforces.com/profile/Ravi_Raj18"><img src="https://img.shields.io/badge/Codeforces-Ravi__Raj18-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/RDHF/"><img src="https://img.shields.io/badge/LeetCode-Knight_1871_·_Top_6%25-FFA116?style=flat-square&logo=leetcode&logoColor=black" /></a>
+  <a href="https://codeforces.com/profile/Ravi_Raj18"><img src="https://img.shields.io/badge/Codeforces-Pupil_1249-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" /></a>
+<a href="https://codolio.com/profile/Vbond"><img src="https://img.shields.io/badge/Codolio-1150%2B_solved_·_26_contests-6C63FF?style=flat-square" /></a>
   <a href="https://www.geeksforgeeks.org/profile/vbond04032020"><img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=Raviraj4343&color=6C63FF&style=flat-square&label=Profile+views" />
 </p>
@@ -30,7 +31,7 @@
 - 🧩 Shipped **3 major backend features**: Multi-Branch Switching, GK Blitz, Book Lot Management
 - 🛠️ Built **4 live full-stack products** — **70+ API endpoints**, real-time Socket.IO, location-based features, JWT/Clerk auth + RBAC, an Android app via Capacitor
 - 🌍 **Latest:** [Volunteer](https://volunteer-beryl.vercel.app/) — hyperlocal missions app with live maps, real-time crew chat, geofenced check-ins & a Bayesian reliability score
-- 🧠 **1000+ DSA problems** solved · LeetCode **1786 (Top 8% globally)** · NTSE Stage 1 · RMO qualified
+- 🧠 **1150+ DSA problems** solved · LeetCode **Knight — 1871 (Top 6% globally)** · Codeforces **Pupil (1249)** · NTSE Stage 1 · RMO qualified
 - 🎓 B.Tech CSE, **BIT Mesra** (2023–2027) · CGPA **8.23/10**
 - 🔭 Currently building **CrkCode** and exploring **system design at scale** (caching, rate limiting, load balancing)
 - 📫 **Open to SDE / Backend / Full-Stack roles** — reach me at **raviraj06112005@gmail.com**
@@ -149,7 +150,7 @@
 
 ### 🏆 Achievements & Leadership
 
-- 🥇 **1000+ DSA problems** across LeetCode (**1786, Top 8%**), Codeforces and GeeksforGeeks
+- 🥇 **1150+ DSA problems** across LeetCode (**Knight · 1871, Top 6%**), Codeforces (**Pupil · 1249**) and GeeksforGeeks · **26 rated contests** · [Codolio](https://codolio.com/profile/Vbond)
 - 🎤 **Technical Member, IET On Campus** (2024–2025) — organized **5+ workshops** on Web Dev & DSA, mentored **50+ juniors**
 - 🏅 **NTSE Stage 1** Qualified (2020) · **RMO** Qualified (2019)
 - 📜 Certifications: [Full Stack Web Development — Udemy](https://drive.google.com/file/d/1b7AuSf0gUmE2x31l-eDm_ACNmXasu1oh/view) · [DSA using C++ — Udemy](https://drive.google.com/file/d/15zNRhqx1wMv8fykUuMKp4lQh4XZ27zb7/view)
