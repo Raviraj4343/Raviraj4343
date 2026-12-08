@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=6C63FF&center=true&vCenter=true&width=640&lines=I+build+production-grade+REST+APIs;Node.js+%7C+Express+%7C+MongoDB+%7C+React;Shipped+3+backend+features+at+Stedzo;1000%2B+DSA+problems+solved;Open+to+SDE+%2F+Backend+%2F+Full-Stack+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=6C63FF&center=true&vCenter=true&width=640&lines=I+build+production-grade+REST+APIs;Node.js+%7C+Express+%7C+MongoDB+%7C+React;Shipped+3+backend+features+at+Stedzo;Latest+build%3A+Volunteer+%7C+MERN+%2B+Socket.IO+%2B+Maps;1000%2B+DSA+problems+solved;Open+to+SDE+%2F+Backend+%2F+Full-Stack+roles" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -28,7 +28,8 @@
 
 - 💼 **Full Stack Engineer Intern @ Stedzo** (May–Jul 2026) — built & scaled **15+ production REST APIs** for a multi-tenant library platform across **20+ service modules**
 - 🧩 Shipped **3 major backend features**: Multi-Branch Switching, GK Blitz, Book Lot Management
-- 🛠️ Built **3 live full-stack products** — 40+ API endpoints, real-time Socket.IO, JWT + RBAC security, an Android app via Capacitor
+- 🛠️ Built **4 live full-stack products** — **70+ API endpoints**, real-time Socket.IO, location-based features, JWT/Clerk auth + RBAC, an Android app via Capacitor
+- 🌍 **Latest:** [Volunteer](https://volunteer-beryl.vercel.app/) — hyperlocal missions app with live maps, real-time crew chat, geofenced check-ins & a Bayesian reliability score
 - 🧠 **1000+ DSA problems** solved · LeetCode **1786 (Top 8% globally)** · NTSE Stage 1 · RMO qualified
 - 🎓 B.Tech CSE, **BIT Mesra** (2023–2027) · CGPA **8.23/10**
 - 🔭 Currently building **CrkCode** and exploring **system design at scale** (caching, rate limiting, load balancing)
@@ -51,6 +52,21 @@
 <tr>
 <td width="50%" valign="top">
 
+#### 🌍 [Volunteer](https://volunteer-beryl.vercel.app/) — Hyperlocal Missions & Study Mates 🆕
+`React 19` `Node.js` `Express 5` `MongoDB` `Socket.IO` `Leaflet` `Clerk`
+
+- Create & join local missions on a **live map** — filters by category, distance & date
+- **Real-time crew chat** per mission: typing indicators, send-retry, cursor pagination
+- **Geofenced check-in** (300 m, time-windowed) that logs volunteer hours
+- **Bayesian reliability score** from anonymous peer ratings & no-show flags
+- **Study-mate matching** by subject, exam, level, free time & distance
+- **30+ REST endpoints**, Zod validation on every route, per-user rate limits, report/block + admin moderation
+
+[🔗 Live](https://volunteer-beryl.vercel.app/) · [📂 Code](https://github.com/Raviraj4343/Volunteer)
+
+</td>
+<td width="50%" valign="top">
+
 #### 🧑‍💻 [CrkCode](https://crkcode.vercel.app/) — Company-wise Interview Prep
 `React` `Node.js` `Express` `MongoDB` `Cloudinary`
 
@@ -63,6 +79,8 @@
 [🔗 Live](https://crkcode.vercel.app/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### 🤝 [HYB — Help Your Buddy](https://hlpbdy.vercel.app/) — Campus Peer Support
@@ -77,8 +95,6 @@
 [🔗 Live](https://hlpbdy.vercel.app/) · [📂 Code](https://github.com/Raviraj4343/HYB)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### 💪 [FitCek](https://fitcek.vercel.app/) — Smart Health Tracking
@@ -92,16 +108,6 @@
 [🔗 Live](https://fitcek.vercel.app/) · [📂 Code](https://github.com/Raviraj4343/fitcek)
 
 </td>
-<td width="50%" valign="top">
-
-#### 🌐 [Portfolio](https://raj43.vercel.app/)
-`React` `JavaScript`
-
-- My projects, skills and experience in one place
-
-[🔗 Live](https://raj43.vercel.app/)
-
-</td>
 </tr>
 </table>
 
@@ -113,7 +119,7 @@
 <img src="https://skillicons.dev/icons?i=cpp,java,python,js" />
 
 **Frontend** &nbsp;
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind" />
+<img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind" />
 
 **Backend** &nbsp;
 <img src="https://skillicons.dev/icons?i=nodejs,express,redis" />
@@ -124,7 +130,8 @@
 **Tools & Cloud** &nbsp;
 <img src="https://skillicons.dev/icons?i=git,github,postman,vercel,vscode" />
 
-- **Backend:** RESTful APIs · JWT · RBAC · Socket.IO · Mongoose · Rate limiting
+- **Backend:** RESTful APIs · JWT · Clerk · RBAC · Socket.IO · Mongoose · Zod validation · Rate limiting · Webhooks
+- **Frontend:** React · TanStack Query · Tailwind CSS · shadcn/ui · Leaflet maps
 - **System Design:** HLD · Load Balancing · Caching (Redis) · Horizontal & Vertical Scaling
 - **CS Fundamentals:** DSA · OOP · DBMS · Operating Systems · Computer Networks
 - **Services:** Render · Cloudinary · Brevo · Clerk
